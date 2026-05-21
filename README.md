@@ -58,3 +58,9 @@ The exception was intentionally scoped narrowly to avoid weakening endpoint secu
 
 ## Outcome
 Successfully reduced recurring false positive alerts across the environment while maintaining security visibility.
+
+## Project Screenshots
+
+<img width="1051" height="364" alt="approved-authenticator-exception png" src="https://github.com/user-attachments/assets/17e20374-2822-46a5-820f-a46172c48ed7" />
+<img width="1104" height="471" alt="critical-alert-dashboard png" src="https://github.com/user-attachments/assets/17b10a30-960f-43ab-8c35-0d41107d5a48" />
+
